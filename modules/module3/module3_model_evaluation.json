@@ -1,0 +1,25 @@
+{
+  "records": 300,
+  "features": 13,
+  "train_records": 225,
+  "test_records": 75,
+  "class_counts": {
+    "0": 37,
+    "1": 263
+  },
+  "accuracy": 0.8667,
+  "precision": 0.8889,
+  "recall": 0.9697,
+  "f1_score": 0.9275,
+  "roc_auc": 0.766,
+  "confusion_matrix_labels_0_1": [
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      64
+    ]
+  ]
+}

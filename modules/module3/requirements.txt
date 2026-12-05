@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn==1.8.0
+joblib
+shap
+fastapi==0.115.12
+uvicorn[standard]
+pydantic
+python-multipart
+matplotlib
